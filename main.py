@@ -55,9 +55,9 @@ if st.button('Calculate Risk'):
                                                 residence_type, loan_purpose, loan_type)
 
     # Display the results
-    # st.write(f"Deafult Probability: {probability:.2%}")
-    # st.write(f"Credit Score: {credit_score}")
-    # st.write(f"Rating: {rating}")
-    st.write(f"Deafult Probability: {20:.2%}")
-    st.write(f"Credit Score: 600")
-    st.write(f"Rating: Average")
+    st.write(f"Deafult Probability: {probability:.2%}")
+    st.write(f"Credit Score: {credit_score}")
+    st.write(f"Rating: {rating}")
+    # st.write(f"Deafult Probability: {20:.2%}")
+    # st.write(f"Credit Score: 600")
+    # st.write(f"Rating: Average")
